@@ -1,0 +1,26 @@
+# Roadmap 2021
+
+### short term
+* Establish monthly meetings (annouced on github)
+
+### half-year (30.6.2021)
+* Hold BoF at FOSSGIS 2021
+* Release version 1.0 of the GeoServer-Plugin
+* Publish GeoStyler-Tutorial on the next OSGeo Live
+* Move [REST interface](https://github.com/chrismayer/geostyler-rest) to GeoStyler org
+* Improve website
+  * Create graphics that visualize the ideas of GeoStyler
+  * Mention UI and REST interface
+  * Create pages with examples/tutorials
+    * 1 UI Tutorial page
+    * 1 CMD Tutorial page
+    * 1 REST interface page
+
+### year (31.12.2021)
+* Make a codesprint in the second half year
+* Contact possible partners and relevant projects for participation
+  * e.G. https://github.com/mapbender
+
+### long term
+* increase visibility
+* communitybuilding
