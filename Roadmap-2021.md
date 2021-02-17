@@ -1,7 +1,8 @@
 # Roadmap 2021
 
 ### short term
-* Establish monthly meetings (annouced on github)
+* Establish monthly meetings (annouced on github) :heavy_check_mark: 
+  * https://github.com/geostyler/geostyler/discussions/1341
 
 ### half-year (30.6.2021)
 * Hold BoF at FOSSGIS 2021
