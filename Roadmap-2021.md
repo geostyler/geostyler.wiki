@@ -7,7 +7,7 @@
 ### half-year (30.6.2021)
 * Hold BoF at FOSSGIS 2021
 * Release version 1.0 of the GeoServer-Plugin
-* Publish GeoStyler-Tutorial on the next OSGeo Live
+* Publish GeoStyler-Tutorial on the next OSGeo Live  :heavy_check_mark: 
 * Move [REST interface](https://github.com/chrismayer/geostyler-rest) to GeoStyler org
 * Improve website
   * Create graphics that visualize the ideas of GeoStyler
