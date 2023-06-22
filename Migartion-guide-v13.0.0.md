@@ -48,5 +48,10 @@ The following props have been modified or removed from the <Style /> component:
 | `colorSpaces` | Moved to `GeoStylerContext.composition.RuleGenerator.colorSpaces` |
 | `useBrewerColorRamps` | Moved to `GeoStylerContext.composition.RuleGenerator.useBrewerColorRamps` |
 
-### `UnsupportedPropertiesContext`, `CompositionContext`, `DefaultValueContext`
-These older contexts have been removed and merged
+### `UnsupportedPropertiesContext`, `CompositionContext`, `DefaultValueContext`, `DataProvider`
+These older contexts and providers have been removed and merged into the [`GeoStylerContext`](https://geostyler.github.io/geostyler/latest/index.html#/GeoStylerContext)
+
+### BrowserBuild
+
+The browser version of the GeoStyler is now created with vite instead of WebPack. The new browser build can be found under `node_modules/geostyler/browser/geostyler.js.iife.js`.
+
