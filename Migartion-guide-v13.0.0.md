@@ -29,11 +29,11 @@ import { GeoStylerContext, locale } from 'geostyler';
 ### <Style /> component:
 The following props have been modified or removed from the <Style /> component:
 
-| Modified/Removed property      | Substition           |
+| Modified/Removed property | Substition |
 | ------------:|:-------------|
-| `locale`      | Moved to `GeoStylerContext.locale` |
+| `locale` | Moved to `GeoStylerContext.locale` |
 | `data` | Moved to `GeoStylerContext.data` |
-| `compact`      | Removed as the none compact layout was removed from GeoStyler. You may want to have a look at CardStyle |
+| `compact` | Removed as the none compact layout was removed from GeoStyler. You may want to have a look at CardStyle |
 | `enableClassification` | inverted to `disableClassification` |
 | `dataProjection` |  :soon:  Will be moved to `GeoStylerContext.composition.PreviewMap` |
 | `filterUiProps` |  :soon:  Will be moved to `GeoStylerContext.composition.FilterTree` |
