@@ -33,7 +33,7 @@ The following props have been modified or removed from the <Style /> component:
 | ------------:|:-------------|
 | `locale` | Moved to `GeoStylerContext.locale` |
 | `data` | Moved to `GeoStylerContext.data` |
-| `compact` | Removed as the none compact layout was removed from GeoStyler. You may want to have a look at CardStyle |
+| `compact` | Removed as the non-compact layout was removed from GeoStyler. You may want to have a look at CardStyle |
 | `enableClassification` | inverted to `disableClassification` |
 | `dataProjection` |  :soon:  Will be moved to `GeoStylerContext.composition.PreviewMap` |
 | `filterUiProps` |  :soon:  Will be moved to `GeoStylerContext.composition.FilterTree` |
