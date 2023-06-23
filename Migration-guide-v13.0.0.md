@@ -37,7 +37,7 @@ The following props have been modified or removed from the <Style /> component:
 | `enableClassification` | inverted to `disableClassification` |
 | `dataProjection` |  :soon:  Will be moved to `GeoStylerContext.composition.PreviewMap` |
 | `filterUiProps` |  :soon:  Will be moved to `GeoStylerContext.composition.FilterTree` |
-| `ruleNameProps` | Removed as the none compact layout was removed from GeoStyler. |
+| `ruleNameProps` | Removed as the non-compact layout was removed from GeoStyler. |
 | `ruleTableProps` | Moved to `GeoStylerContext.composition.Rules` |
 | `ruleRendererType` | Moved to `GeoStylerContext.composition.Renderer.rendererType` |
 | `sldRendererProps` | Moved to `GeoStylerContext.composition.SLDRenderer` |
