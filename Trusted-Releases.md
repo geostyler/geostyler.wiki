@@ -5,6 +5,7 @@
 The following things need to be considered:
 
 * if the repo uses the semantic release action, you'll need to switch back to use `npx semantic-release` directly
+* ensure to use semantic-release >= 25
 * if the repo uses bun, you'll need to switch back to npm
 * make sure to remove the `NPM_TOKEN` if set
 
