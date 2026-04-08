@@ -4,7 +4,7 @@ Based on the [OSGeo Project Graduation Checklist version 2.0](https://www.osgeo.
 
 # Overview
 
-This checklist is based on the pgRouting master branch at https://github.com/pgRouting/pgrouting/tree/main)
+This checklist is based on the GeoStyler main branch at https://github.com/geostyler/geostyler/tree/main)
 
 # Incubation Checklist
 
