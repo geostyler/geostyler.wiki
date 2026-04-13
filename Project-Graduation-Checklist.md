@@ -39,8 +39,8 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 - [x] All project source code is available under an Open Source license
   - Link to license: https://github.com/geostyler/geostyler/blob/main/LICENSE
-- [ ] Project documentation is available under an open license (e.g. Creative Commons)
-  - **TODO** provide license for documentation
+- [x] Project documentation is available under an open license (e.g. Creative Commons)
+  - Link to license: https://github.com/geostyler/geostyler?tab=readme-ov-file#license
 - [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice
 - [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document
   - **TODO** check what to put here
